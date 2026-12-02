@@ -1,5 +1,7 @@
 # TaskFlow API
 
+[![TaskFlow Tests](https://github.com/Arbuzyan/taskflow/actions/workflows/tests.yml/badge.svg)](https://github.com/Arbuzyan/taskflow/actions/workflows/tests.yml)
+
 A RESTful task and project management API built with Python, FastAPI, and PostgreSQL.
 
 TaskFlow provides user authentication, project management, task management, and access control. The application follows a layered architecture with separate API endpoints, services, repositories, database models, and Pydantic schemas.
